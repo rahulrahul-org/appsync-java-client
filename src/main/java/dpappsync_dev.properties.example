@@ -1,0 +1,13 @@
+AUTH_TYPE=COGNITO_USER_POOL
+
+###This property for unauthenticated user#####
+COGNITO_IDENTITY_POOL_ID=
+API_KEY=da2-<REDACTED>
+
+###This property for authenticated user#####
+COGNITO_USER_POOL_CLIENT_ID=<REDACTED>
+COGNITO_USER_POOL_ID=ap-southeast-2_<USER_POOL_ID>
+
+###This property for authenticated user#####
+APPSYNC_ENDPOINT=https://<YOUR_APPSYNC_ENDPOINT>
+CDN_URL=https://<YOUR_APPSYNC_ENDPOINT>

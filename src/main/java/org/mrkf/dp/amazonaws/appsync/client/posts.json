@@ -1,0 +1,13 @@
+{
+  "posts": [
+  	{
+  	  "mediaKeys": ["HighChair1.jpg", "HighChair2.jpg"],
+      "resizedKeys": ["HighChair1.jpg", "HighChair2.jpg"],
+      "description": "Toddler high chair",
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "deviceId": "dummy to be replaced programmatically",
+      "postTimestamp": "dummy to be replaced programmatically"
+   	}
+  ]
+}

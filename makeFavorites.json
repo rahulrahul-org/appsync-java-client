@@ -1,0 +1,13 @@
+{
+  "makeFavorites": [
+  	{
+  	  "postId": "00000000-0000-0000-0000-000000000000",
+      "deviceId": "00000000-0000-0000-0000-000000000000",
+      "resizedKeys": ["th1", "th2"],
+      "description": "fav-1",
+      "location": "Location",
+      "createdOn": "2019-01-31T04:42:56.100Z",
+      "favoriteTimestamp": "2019-01-31T04:42:56.397Z"
+   	}
+  ]
+}

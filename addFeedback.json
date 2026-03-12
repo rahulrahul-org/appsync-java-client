@@ -1,0 +1,29 @@
+{
+  "addFeedback": [
+  	{
+  	  "deviceId": "00000000-0000-0000-0000-000000000000",
+      "feedback": "feed-1",
+      "feedbackTimestamp": "2019-01-31T04:42:56.397Z"
+   	},
+   	{
+  	  "deviceId": "00000000-0000-0000-0000-000000000000",
+      "feedback": "feed-2",
+      "feedbackTimestamp": "2019-01-31T04:42:56.398Z"
+   	},
+   	{
+  	  "deviceId": "00000000-0000-0000-0000-000000000000",
+      "feedback": "feed-3",
+      "feedbackTimestamp": "2019-01-31T04:42:56.399Z"
+   	},
+   	{
+  	  "deviceId": "00000000-0000-0000-0000-000000000000",
+      "feedback": "feed-4",
+      "feedbackTimestamp": "2019-01-31T04:42:56.390Z"
+   	},
+   	{
+  	  "deviceId": "00000000-0000-0000-0000-000000000000",
+      "feedback": "feed-5",
+      "feedbackTimestamp": "2019-01-31T04:42:56.391Z"
+   	},
+  ]
+}
